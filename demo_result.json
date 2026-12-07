@@ -1,0 +1,301 @@
+{
+  "sequence": {
+    "name": "synthetic_example_not_a_real_gene",
+    "dna": "GGTGTACCCCGGTAGCAGCGTATCTTCGCTGCCCGTAAGGGCGCTCTCACACAAGTGGTATTTACGAGGATAGTCGGGAGTATTGAAAGTAGTGAACTAAAGAACGCGGTTAGCTATCATCTCTCTGTCCTGTCTGTGACAACCATGACCTTTTTACATGACCCCTGTGCGTTATGACAA",
+    "length_bp": 180,
+    "gc_percent": 48.888888888888886
+  },
+  "target": {
+    "start_1based": 61,
+    "end_1based_inclusive": 120
+  },
+  "settings": {
+    "min_length": 18,
+    "max_length": 20,
+    "optimal_length": 20,
+    "min_gc": 35.0,
+    "max_gc": 65.0,
+    "min_tm": 50.0,
+    "max_tm": 64.0,
+    "optimal_tm": 60.0,
+    "max_tm_difference": 4.0,
+    "min_product": 80,
+    "max_product": 300,
+    "search_window": 60,
+    "top_n": 5,
+    "length_weight": 1.0,
+    "tm_weight": 1.0
+  },
+  "counts": {
+    "forward": {
+      "examined": 126,
+      "gc_rejected": 35,
+      "tm_rejected": 8,
+      "accepted": 83
+    },
+    "reverse": {
+      "examined": 126,
+      "gc_rejected": 6,
+      "tm_rejected": 0,
+      "accepted": 120
+    },
+    "pairs": {
+      "examined": 9960,
+      "product_rejected": 0,
+      "tm_difference_rejected": 4282,
+      "accepted": 5678
+    },
+    "returned": 5
+  },
+  "warnings": [
+    "Educational use only; not validated for experimental design.",
+    "Tm uses the approximate Wallace rule.",
+    "No genome-wide specificity checking is performed.",
+    "Complementarity counts are not thermodynamic predictions."
+  ],
+  "messages": [
+    "Candidates are ranked by teaching penalty, not predicted experimental success."
+  ],
+  "pairs": [
+    {
+      "rank": 1,
+      "total_penalty": 1.0,
+      "forward": {
+        "sequence_5to3": "TACCCCGGTAGCAGCGTAT",
+        "strand": "+",
+        "start_1based": 5,
+        "end_1based_inclusive": 23,
+        "length_nt": 19,
+        "gc_percent": 57.89473684210526,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 1.0,
+          "tm_penalty": 0.0,
+          "total": 1.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "reverse": {
+        "sequence_5to3": "TGTCACAGACAGGACAGAGA",
+        "strand": "-",
+        "start_1based": 122,
+        "end_1based_inclusive": 141,
+        "length_nt": 20,
+        "gc_percent": 50.0,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 0.0,
+          "tm_penalty": 0.0,
+          "total": 0.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "tm_difference_c": 0.0,
+      "product_start_1based": 5,
+      "product_end_1based_inclusive": 141,
+      "product_length_bp": 137,
+      "cross_complementarity": {
+        "longest_run": 2,
+        "longest_3prime_run": 1
+      }
+    },
+    {
+      "rank": 2,
+      "total_penalty": 1.0,
+      "forward": {
+        "sequence_5to3": "TACCCCGGTAGCAGCGTAT",
+        "strand": "+",
+        "start_1based": 5,
+        "end_1based_inclusive": 23,
+        "length_nt": 19,
+        "gc_percent": 57.89473684210526,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 1.0,
+          "tm_penalty": 0.0,
+          "total": 1.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "reverse": {
+        "sequence_5to3": "TTGTCACAGACAGGACAGAG",
+        "strand": "-",
+        "start_1based": 123,
+        "end_1based_inclusive": 142,
+        "length_nt": 20,
+        "gc_percent": 50.0,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 0.0,
+          "tm_penalty": 0.0,
+          "total": 0.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 1
+        }
+      },
+      "tm_difference_c": 0.0,
+      "product_start_1based": 5,
+      "product_end_1based_inclusive": 142,
+      "product_length_bp": 138,
+      "cross_complementarity": {
+        "longest_run": 2,
+        "longest_3prime_run": 1
+      }
+    },
+    {
+      "rank": 3,
+      "total_penalty": 1.0,
+      "forward": {
+        "sequence_5to3": "TACCCCGGTAGCAGCGTAT",
+        "strand": "+",
+        "start_1based": 5,
+        "end_1based_inclusive": 23,
+        "length_nt": 19,
+        "gc_percent": 57.89473684210526,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 1.0,
+          "tm_penalty": 0.0,
+          "total": 1.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "reverse": {
+        "sequence_5to3": "GTTGTCACAGACAGGACAGA",
+        "strand": "-",
+        "start_1based": 124,
+        "end_1based_inclusive": 143,
+        "length_nt": 20,
+        "gc_percent": 50.0,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 0.0,
+          "tm_penalty": 0.0,
+          "total": 0.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "tm_difference_c": 0.0,
+      "product_start_1based": 5,
+      "product_end_1based_inclusive": 143,
+      "product_length_bp": 139,
+      "cross_complementarity": {
+        "longest_run": 2,
+        "longest_3prime_run": 1
+      }
+    },
+    {
+      "rank": 4,
+      "total_penalty": 1.0,
+      "forward": {
+        "sequence_5to3": "TACCCCGGTAGCAGCGTAT",
+        "strand": "+",
+        "start_1based": 5,
+        "end_1based_inclusive": 23,
+        "length_nt": 19,
+        "gc_percent": 57.89473684210526,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 1.0,
+          "tm_penalty": 0.0,
+          "total": 1.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "reverse": {
+        "sequence_5to3": "TGGTTGTCACAGACAGGACA",
+        "strand": "-",
+        "start_1based": 126,
+        "end_1based_inclusive": 145,
+        "length_nt": 20,
+        "gc_percent": 50.0,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 0.0,
+          "tm_penalty": 0.0,
+          "total": 0.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 4
+        }
+      },
+      "tm_difference_c": 0.0,
+      "product_start_1based": 5,
+      "product_end_1based_inclusive": 145,
+      "product_length_bp": 141,
+      "cross_complementarity": {
+        "longest_run": 3,
+        "longest_3prime_run": 1
+      }
+    },
+    {
+      "rank": 5,
+      "total_penalty": 1.0,
+      "forward": {
+        "sequence_5to3": "TACCCCGGTAGCAGCGTAT",
+        "strand": "+",
+        "start_1based": 5,
+        "end_1based_inclusive": 23,
+        "length_nt": 19,
+        "gc_percent": 57.89473684210526,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 1.0,
+          "tm_penalty": 0.0,
+          "total": 1.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 2
+        }
+      },
+      "reverse": {
+        "sequence_5to3": "ATGGTTGTCACAGACAGGAC",
+        "strand": "-",
+        "start_1based": 127,
+        "end_1based_inclusive": 146,
+        "length_nt": 20,
+        "gc_percent": 50.0,
+        "tm_c_estimate": 60.0,
+        "penalty": {
+          "length_penalty": 0.0,
+          "tm_penalty": 0.0,
+          "total": 0.0
+        },
+        "self_complementarity": {
+          "longest_run": 4,
+          "longest_3prime_run": 3
+        }
+      },
+      "tm_difference_c": 0.0,
+      "product_start_1based": 5,
+      "product_end_1based_inclusive": 146,
+      "product_length_bp": 142,
+      "cross_complementarity": {
+        "longest_run": 3,
+        "longest_3prime_run": 2
+      }
+    }
+  ]
+}
