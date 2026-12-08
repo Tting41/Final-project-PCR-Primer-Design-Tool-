@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #16312d;
+  background: #eff5f2;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1040px; margin: auto; padding: clamp(16px, 5vw, 52px); }
+header { background: #143c36; color: #fff; border-radius: 18px; padding: 28px; }
+header p { color: #bee2d7; font-size: .78rem; letter-spacing: .12em; }
+h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.1; }
+section { padding: 24px; margin: 20px 0; background: white; border-radius: 16px; border: 1px solid #dce8e2; }
+h2 { margin: 0 0 14px; }
+label { display: block; font-weight: 650; }
+textarea, input, select {
+  border: 1px solid #8ca59d;
+  border-radius: 8px;
+  padding: 9px;
+  font: inherit;
+  color: inherit;
+  background: white;
+}
+textarea, input { width: 100%; margin: 6px 0; }
+textarea { resize: vertical; font-family: monospace; }
+.coordinates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+button, .secondary {
+  display: inline-block;
+  border: 1px solid #176454;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+button { background: #176454; color: white; cursor: pointer; }
+a, .secondary { color: #125c4d; }
+nav, .picker { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 18px; }
+.note, figcaption, .axis { color: #46615a; }
+.error { color: #9c2020; background: #ffeded; border-radius: 8px; padding: 12px; }
+.scroll { overflow: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+td, th { padding: 9px; border-bottom: 1px solid #dce8e2; }
+th { background: #edf5f1; overflow-wrap: anywhere; min-width: 72px; }
+figure { margin: 0; }
+.track { display: flex; justify-content: space-between; margin: 9px 0 2px; }
+.rail { height: 12px; background: #e6efeb; border-radius: 3px; overflow: hidden; }
+.rail div { height: 100%; }
+.forward { background: #197e6b; }
+.reverse { background: #7747ae; }
+.target { background: #bd6a15; }
+details { margin-top: 10px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media print { body, section { background: white; } main { padding: 0; } }
